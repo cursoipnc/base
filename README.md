@@ -1,3 +1,3 @@
 # Base Repository
 
-Please clone me!
+Please, fork me!
